@@ -1,0 +1,166 @@
+/* Page background */
+.register-page {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #f8f9fa; /* light gray */
+}
+
+/* Card */
+.register-card {
+    width: 380px;
+    padding: 30px;
+    border-radius: 12px;
+
+    background: white;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+
+    text-align: center;
+}
+
+/* Title */
+.title {
+    font-weight: 600;
+    margin-bottom: 5px;
+    color: #333;
+}
+
+.subtitle {
+    font-size: 14px;
+    margin-bottom: 20px;
+    color: #777;
+}
+
+/* Inputs */
+.input-group {
+    margin-bottom: 15px;
+}
+
+.input-group input,
+.input-group select {
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    outline: none;
+}
+
+/* Focus effect */
+.input-group input:focus,
+.input-group select:focus {
+    border-color: #C8A165;
+    box-shadow: 0 0 5px rgba(200,161,101,0.5);
+}
+
+/* Button */
+.register-btn {
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+
+    background-color: #C8A165;
+    color: white;
+    font-weight: 600;
+
+    transition: 0.3s;
+}
+
+.register-btn:hover {
+    background-color: #a67c52;
+}
+
+/* OTP */
+.otp-input {
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    margin: 15px 0;
+}
+
+.verify-btn {
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+
+    background-color: #28a745;
+    color: white;
+    font-weight: 600;
+}
+
+/* Page */
+.login-page {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #f8f9fa;
+}
+
+/* Card */
+.login-card {
+    width: 380px;
+    padding: 30px;
+    border-radius: 12px;
+    background: white;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+/* Title */
+.title {
+    font-weight: 600;
+    margin-bottom: 5px;
+    color: #333;
+}
+
+.subtitle {
+    font-size: 14px;
+    margin-bottom: 20px;
+    color: #777;
+}
+
+/* Inputs */
+.input-group {
+    margin-bottom: 15px;
+}
+
+.input-group input,
+.input-group select {
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+}
+
+/* Focus */
+.input-group input:focus,
+.input-group select:focus {
+    border-color: #C8A165;
+    box-shadow: 0 0 5px rgba(200,161,101,0.5);
+}
+
+/* Button */
+.login-btn {
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+    background-color: #C8A165;
+    color: white;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.login-btn:hover {
+    background-color: #a67c52;
+}
+
+/* Bottom text */
+.bottom-text {
+    margin-top: 15px;
+    font-size: 14px;
+}
